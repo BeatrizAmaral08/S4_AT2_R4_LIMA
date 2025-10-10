@@ -1,0 +1,179 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background-color: #0056b3; 
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+.categoria-principal {
+    list-style-type: square; 
+    padding-left: 20px;
+}
+
+.categoria-principal li {
+    margin-bottom: 10px;
+}
+
+
+.categoria-principal ol,
+.categoria-principal ul {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding-left: 20px;
+}
+
+dl {
+    border: 1px solid #ddd;
+    padding: 15px;
+    background-color: #e9ecef;
+    border-radius: 5px;
+}
+
+dt {
+    font-weight: bold;
+    color: #007bff; 
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+    border-left: 3px solid #9f9e98;
+    padding-left: 10px;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse; 
+    margin-top: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    background-color: white;
+}
+
+th, td {
+    padding: 12px 15px; 
+    border: 1px solid #ddd; 
+    text-align: left;
+}
+
+
+.tabela-caracteristicas thead th {
+    background-color: #0056b3;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.tabela-caracteristicas .header-principal {
+    background-color: #003366;
+    font-size: 1.1em;
+}
+
+
+.tabela-caracteristicas tbody tr:nth-child(even) {
+    background-color: #f2f2f2; 
+}
+
+.tabela-caracteristicas .linha-destaque {
+    background-color: #d1ecf1; 
+}
+
+
+.tabela-caracteristicas td:nth-child(2) {
+    text-align: center; 
+}
+
+
+.tabela-caracteristicas .disponivel {
+    background-color: #d4edda; 
+    color: #155724; 
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle; 
+}
+
+.tabela-caracteristicas .indisponivel {
+    background-color: #f8d7da; 
+    color: #721c24; 
+    font-weight: bold;
+    text-align: center;
+}
+
+.tabela-caracteristicas .descricao {
+    font-size: 0.9em;
+    font-style: italic;
+    padding-left: 20px;
+}
+
+.tabela-caracteristicas tfoot td {
+    background-color: #ccc;
+    text-align: center;
+    font-size: 0.8em;
+}
+
+
+.tabela-suprimentos {
+ 
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="10"><rect width="10" height="10" fill="#fcfcfc"/><circle cx="5" cy="5" r="1" fill="#eee"/></svg>');
+    background-repeat: repeat;
+}
+
+.tabela-suprimentos th {
+    background-color: #24486c; 
+    color: white;
+}
+
+
+.tabela-interna {
+    width: 100%;
+    margin: 0;
+    box-shadow: none; 
+    border: none;
+}
+
+.tabela-interna th {
+    background-color: #6da9dd; 
+    color: white;
+    padding: 8px; 
+    font-size: 0.9em;
+}
+
+.tabela-interna td {
+    border: 1px dashed #ccc; 
+    padding: 8px;
+    font-size: 0.85em;
+    text-align: center;
+}
+
+.tabela-interna tr:nth-child(odd) {
+    background-color: #f9f9f9; 
+}
+
+
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+    border-top: 1px solid #ccc;
+    font-size: 0.8em;
+    color: #666;
+}
